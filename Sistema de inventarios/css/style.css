@@ -1,0 +1,170 @@
+/* estilos personalizados */
+/* variables de tema mate (tonos más claros) */
+:root {
+    --bg-start: #3e3e3e;
+    --bg-end: #4f4f4f;
+    --card-bg: #4a4a4a;
+    --text-main: #f0f0f0;
+    --text-muted: #c0c0c0;
+    --primary: #7a993e; /* oliva más claro */
+    --primary-hover: #8aad55;
+    --success: #8fbf3f;
+    --success-hover: #a1d25a;
+    --warning: #d4a02a;
+    --warning-hover: #e3b94c;
+    --danger: #a83232;
+    --danger-hover: #c24a4a;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, var(--bg-start) 0%, var(--bg-end) 100%);
+    color: var(--text-main);
+    min-height: 100vh;
+}
+
+/* login card ajuste */
+#login-container .card {
+    border: none;
+    border-radius: 0.75rem;
+    background-color: var(--card-bg);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+#login-container h3 {
+    color: var(--text-main);
+}
+#login-container label {
+    color: var(--text-muted);
+}
+#login-container .form-control,
+#login-container .form-select {
+    background-color: #2e2e2e;
+    color: var(--text-main);
+    border: 1px solid #444;
+}
+#login-container .form-control:focus {
+    background-color: #3a3a3a;
+    color: var(--text-main);
+}
+
+.card { border-radius: 0.5rem; }
+
+.navbar-brand {
+    font-weight: bold;
+    letter-spacing: 0.05rem;
+}
+.navbar {
+    background-color: var(--card-bg);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* tablas */
+table { margin-top: 1rem; }
+table.table-striped > tbody > tr:nth-of-type(odd) {
+    background-color: #484848;
+}
+
+/* botones personalizados — tonos mate */
+.btn-primary, .btn-success, .btn-warning, .btn-danger {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    border: none;
+    transition: background-color 0.2s, transform 0.1s;
+    color: var(--text-main);
+}
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-1px);
+}
+.btn-primary:after,
+.btn-success:after,
+.btn-warning:after,
+.btn-danger:after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 0;
+    height: 0;
+    background: rgba(255,255,255,0.3);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.5s ease, height 0.5s ease;
+}
+.btn-primary:active:after,
+.btn-success:active:after,
+.btn-warning:active:after,
+.btn-danger:active:after {
+    width: 200px;
+    height: 200px;
+    transition: 0s;
+}
+
+.btn-success {
+    background-color: var(--success);
+    border: none;
+    color: var(--text-main);
+}
+.btn-success:hover {
+    background-color: var(--success-hover);
+}
+.btn-warning {
+    background-color: var(--warning);
+    border: none;
+    color: #1f2937;
+}
+.btn-warning:hover {
+    background-color: var(--warning-hover);
+}
+.btn-danger {
+    background-color: var(--danger);
+    border: none;
+    color: var(--text-main);
+}
+.btn-danger:hover {
+    background-color: var(--danger-hover);
+}
+
+/* navbar oscuro */
+.navbar {
+    background-color: #111827 !important;
+}
+.navbar .nav-link,
+.navbar .navbar-brand,
+.navbar .navbar-text {
+    color: #d1d5db !important;
+}
+.navbar .nav-link:hover {
+    color: #fff !important;
+}
+
+/* tablas oscuras */
+table {
+    margin-top: 1rem;
+    color: #e5e7eb;
+}
+
+/* panel de contenido general */
+#content {
+    background-color: #1f2937;
+    padding: 1rem;
+    border-radius: 0.5rem;
+}
+table.table-striped > tbody > tr:nth-of-type(odd) {
+    background-color: #1f2937;
+}
+
+table th {
+    background-color: #111827;
+    color: #f3f4f6;
+}
+
+/* operaciones */
+.btn-action { margin-right: 0.5rem; }
+
+/* ocultar secciones */
+.hidden { display: none !important; }
